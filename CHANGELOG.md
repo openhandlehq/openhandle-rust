@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.12](https://github.com/openhandlehq/openhandle-rust/compare/v1.2.11...v1.2.12) (2026-11-28)
+
+
+### Features
+
+* sync API contract ([bf892e9](https://github.com/openhandlehq/openhandle-rust/commit/bf892e962dd1da56760f43271425524442298951))
+* sync SDK source ([0c095c3](https://github.com/openhandlehq/openhandle-rust/commit/0c095c3099f41e1e338827ed519f46eecaef36e5))
+
 ## [1.2.11](https://github.com/openhandlehq/openhandle-rust/compare/v1.2.10...v1.2.11) (2026-11-23)
 
 
