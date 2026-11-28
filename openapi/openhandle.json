@@ -19353,7 +19353,9 @@
               {
                 "type": "null"
               }
-            ]
+            ],
+            "deprecated": true,
+            "description": "Deprecated: X stopped sending the note summary in November 2026. It is always null. Read the note text from preview."
           },
           "title": {
             "minLength": 1,
@@ -19720,6 +19722,8 @@
             ]
           },
           "isNft": {
+            "deprecated": true,
+            "description": "Deprecated: X stopped sending this in November 2026. It is always null.",
             "type": [
               "boolean",
               "null"
@@ -21479,6 +21483,8 @@
             "type": "string"
           },
           "hasCustomTimelines": {
+            "deprecated": true,
+            "description": "Deprecated: X stopped sending this in November 2026. It is always null.",
             "type": [
               "boolean",
               "null"
@@ -21489,6 +21495,8 @@
             "type": "string"
           },
           "isLifelineInstitution": {
+            "deprecated": true,
+            "description": "Deprecated: X stopped sending this in November 2026. It is always null.",
             "type": [
               "boolean",
               "null"
@@ -21569,7 +21577,9 @@
             "$ref": "#/components/schemas/TwitterVisibility"
           },
           "withheld": {
-            "$ref": "#/components/schemas/TwitterWithheld"
+            "$ref": "#/components/schemas/TwitterWithheld",
+            "deprecated": true,
+            "description": "Deprecated: X stopped sending this in November 2026. Every field inside is always null."
           }
         },
         "required": [
@@ -21780,6 +21790,8 @@
             ]
           },
           "hasCustomTimelines": {
+            "deprecated": true,
+            "description": "Deprecated: X stopped sending this in November 2026. It is always null.",
             "type": [
               "boolean",
               "null"
@@ -21793,6 +21805,8 @@
             ]
           },
           "isLifelineInstitution": {
+            "deprecated": true,
+            "description": "Deprecated: X stopped sending this in November 2026. It is always null.",
             "type": [
               "boolean",
               "null"
@@ -21876,7 +21890,9 @@
             "$ref": "#/components/schemas/TwitterVisibility"
           },
           "withheld": {
-            "$ref": "#/components/schemas/TwitterWithheld"
+            "$ref": "#/components/schemas/TwitterWithheld",
+            "deprecated": true,
+            "description": "Deprecated: X stopped sending this in November 2026. Every field inside is always null."
           }
         },
         "required": [
@@ -24337,7 +24353,7 @@
   "info": {
     "description": "Read public social data through one API contract. API keys starting with oh_test_ use the deterministic synthetic dataset and record a $0.000 actual charge. Keys starting with oh_live_, plus legacy oh_ keys, use real public data and normal billing. Do not send an environment parameter or header.",
     "title": "Openhandle API",
-    "version": "1.2.11"
+    "version": "1.2.12"
   },
   "openapi": "3.1.0",
   "paths": {
@@ -131530,7 +131546,8 @@
     },
     "/v1/twitter/search/suggestions": {
       "get": {
-        "description": "Search suggestions from public Twitter data. Test and Live use the same route, parameters, response schema, pagination, and errors. In Test, null means unavailable, not zero.",
+        "deprecated": true,
+        "description": "Deprecated: X removed its search suggestions in November 2026. This operation answers HTTP 410 with UPSTREAM_DISCONTINUED and has no replacement. Use search users for profile lookups. Search suggestions from public Twitter data. Test and Live use the same route, parameters, response schema, pagination, and errors. In Test, null means unavailable, not zero.",
         "operationId": "Twitter_search_suggestions_list",
         "parameters": [
           {
