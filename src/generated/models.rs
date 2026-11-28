@@ -6967,7 +6967,8 @@ pub struct TwitterCommunityNote {
     /// The `shortTitle` field.
     #[serde(rename = "shortTitle")]
     pub short_title: Option<String>,
-    /// The `summary` field.
+    /// Deprecated: X stopped sending the note summary in November 2026. It is always
+    /// null. Read the note text from preview.
     pub summary: Option<Box<TwitterRichText>>,
     /// The `title` field.
     pub title: Option<String>,
@@ -7105,7 +7106,7 @@ pub struct TwitterImage {
     pub alt_text: Option<String>,
     /// The `height` field.
     pub height: Option<i64>,
-    /// The `isNft` field.
+    /// Deprecated: X stopped sending this in November 2026. It is always null.
     #[serde(rename = "isNft")]
     pub is_nft: Option<bool>,
     /// The `role` field.
@@ -7726,13 +7727,13 @@ pub struct TwitterProfile {
     /// The `handle` field.
     #[serde(deserialize_with = "crate::de::null_as_default")]
     pub handle: String,
-    /// The `hasCustomTimelines` field.
+    /// Deprecated: X stopped sending this in November 2026. It is always null.
     #[serde(rename = "hasCustomTimelines")]
     pub has_custom_timelines: Option<bool>,
     /// The `id` field.
     #[serde(deserialize_with = "crate::de::null_as_default")]
     pub id: String,
-    /// The `isLifelineInstitution` field.
+    /// Deprecated: X stopped sending this in November 2026. It is always null.
     #[serde(rename = "isLifelineInstitution")]
     pub is_lifeline_institution: Option<bool>,
     /// The `isPrivate` field.
@@ -7768,7 +7769,8 @@ pub struct TwitterProfile {
     /// The `visibility` field.
     #[serde(deserialize_with = "crate::de::null_as_default")]
     pub visibility: Box<TwitterVisibility>,
-    /// The `withheld` field.
+    /// Deprecated: X stopped sending this in November 2026. Every field inside is
+    /// always null.
     #[serde(deserialize_with = "crate::de::null_as_default")]
     pub withheld: Box<TwitterWithheld>,
 }
@@ -7848,12 +7850,12 @@ pub struct TwitterProfileReference {
     pub extracted: Box<TwitterExtracted>,
     /// The `handle` field.
     pub handle: Option<String>,
-    /// The `hasCustomTimelines` field.
+    /// Deprecated: X stopped sending this in November 2026. It is always null.
     #[serde(rename = "hasCustomTimelines")]
     pub has_custom_timelines: Option<bool>,
     /// The `id` field.
     pub id: Option<String>,
-    /// The `isLifelineInstitution` field.
+    /// Deprecated: X stopped sending this in November 2026. It is always null.
     #[serde(rename = "isLifelineInstitution")]
     pub is_lifeline_institution: Option<bool>,
     /// The `isPrivate` field.
@@ -7888,7 +7890,8 @@ pub struct TwitterProfileReference {
     /// The `visibility` field.
     #[serde(deserialize_with = "crate::de::null_as_default")]
     pub visibility: Box<TwitterVisibility>,
-    /// The `withheld` field.
+    /// Deprecated: X stopped sending this in November 2026. Every field inside is
+    /// always null.
     #[serde(deserialize_with = "crate::de::null_as_default")]
     pub withheld: Box<TwitterWithheld>,
 }
